@@ -1,0 +1,64 @@
+{
+ "theme": "veil",
+ "slug": "veil-ask-the-cards-one-question",
+ "title": "Ask the cards one question",
+ "angle": "ask the cards one question",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "ch-tarot.webp",
+   "kicker": "Tonight's ritual",
+   "lines": [
+    "Ask the cards",
+    "*one question."
+   ],
+   "sub": "Just one. Make it count.",
+   "dur": 4.2
+  },
+  {
+   "type": "bullets",
+   "bg": "vt-world.webp",
+   "title": "Not sure what to ask?",
+   "items": [
+    [
+     "What do I need to see?",
+     "Not what I want to see."
+    ],
+    [
+     "What am I holding onto?",
+     "And is it time to let go?"
+    ],
+    [
+     "Where should my energy go?",
+     "This week. Not forever."
+    ]
+   ],
+   "foot": "Or ask your own",
+   "dur": 6.6,
+   "numbered": true
+  },
+  {
+   "type": "statement",
+   "bg": "hd-tarot.webp",
+   "text": "Breathe. Hold your question. Pull one card.",
+   "sub": "Then sit with what it brings up.",
+   "dur": 4.6
+  },
+  {
+   "type": "statement",
+   "bg": "vt-hub.webp",
+   "text": "Your reading is free. Every room. Every day.",
+   "sub": "Tarot · Runes · Astrology · Tea Leaf · Palm · Crystal Ball",
+   "dur": 4.6
+  },
+  {
+   "type": "cta",
+   "logo": "veil",
+   "kicker": "What's your question?",
+   "headline": "Ask the cards",
+   "url": "theveil.quest",
+   "button": "Get your free reading",
+   "dur": 6.0
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "theme": "outlaw",
+ "slug": "outlaw-white-label-meta-ads-agencies",
+ "title": "White label Meta ads for agencies",
+ "angle": "white label: your agency's name, my work",
+ "scenes": [
+  {"type": "hook", "kicker": "AGENCY OWNERS", "lines": ["Client wants", "*META ADS?"], "sub": "And you don't run them in-house.", "dur": 4.0},
+  {"type": "statement", "text": "Say yes.\nI'll run them\nunder your name.", "sub": "That's white label.", "dur": 4.2},
+  {"type": "bullets", "title": "WHAT YOU GET:", "numbered": true, "items": [
+    ["Your agency's name", "Sold as your service, not mine"],
+    ["Facebook + Instagram", "Meta ads campaigns, run for you"],
+    ["Research, every stage", "Market, audience, competitors, offer, creative"],
+    ["Weekly reports", "On time, every week"]], "dur": 7.4},
+  {"type": "big", "kicker": "Your client sees", "big": "YOUR NAME", "sub": "MY WORK BEHIND IT.", "checks": ["You keep the client", "I do the campaign work"], "dur": 5.0},
+  {"type": "cta", "logo": "outlaw", "kicker": "White label Meta ads for agencies", "headline": "Add Meta ads to your menu.", "url": "outlawbuiltmedia@gmail.com", "button": "OR DM ME", "foot": "Meta Ads · White Label · Research · Weekly Reports", "dur": 6.0}
+ ]
+}
