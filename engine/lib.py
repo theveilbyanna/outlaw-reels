@@ -467,7 +467,8 @@ def render_all(reel, scenes, audio_wav, workers=2, only=None):
     lst = OUT + f'{reel}_list.txt'
     with open(lst, 'w') as fh:
         for s in scenes:
-            fh.write(f"file '{OUT}{s[0]}.mp4'\n")
+            # absolute path: ffmpeg resolves concat entries relative to the list file's folder
+            fh.write(f"file '{os.path.abspath(OUT + s[0] + '.mp4')}'\n")
     silent = OUT + f'{reel}_silent.mp4'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst,
                     '-c', 'copy', silent], check=True)
