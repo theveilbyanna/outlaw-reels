@@ -1,0 +1,22 @@
+{
+ "theme": "frickfake",
+ "slug": "frickfake-grandma-safe-social-media",
+ "title": "Social media safe enough for Grandma",
+ "angle": "grandma-safe social media",
+ "scenes": [
+  {"type": "hook", "kicker": "REAL QUESTION:", "lines": ["IS SOCIAL MEDIA", "SAFE FOR", "*YOUR GRANDMA?"]},
+  {"type": "chat", "title": "GRANDMA'S INBOX", "messages": [
+   ["them", "Hello beautiful, I saw your photos"],
+   ["them", "I'm a doctor overseas. I need a small favor..."],
+   ["me", "who is this??"]
+  ], "dur": 5.0},
+  {"type": "statement", "text": "On FrickFake, that\nmessage never lands.", "sub": "Nobody can message you until you say yes."},
+  {"type": "bullets", "title": "BUILT FOR REAL PEOPLE", "items": [
+   ["A human checks every new member", "No bots. No fake accounts."],
+   ["Her yes comes first", "Strangers can't just DM her"],
+   ["Her own FrickFake number", "Her number is her identity"]
+  ], "dur": 6.4},
+  {"type": "statement", "text": "Punks. Freaks. Weirdos.\nParents. Grandmas.", "sub": "If you're real, you're in."},
+  {"type": "cta", "logo": "frickfake", "kicker": "Send this to your family.", "url": "frickfake-qizi.vercel.app", "button": "ENROLL + GET YOUR NUMBER", "foot": "Real people only. First 100 members = founding members", "dur": 6.5}
+ ]
+}

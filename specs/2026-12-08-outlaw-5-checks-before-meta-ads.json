@@ -1,0 +1,17 @@
+{
+ "theme": "outlaw",
+ "slug": "outlaw-5-checks-before-meta-ads",
+ "title": "5 checks before you run Meta ads",
+ "angle": "5 things to check before you run Meta ads",
+ "scenes": [
+  {"type": "hook", "kicker": "RUNNING META ADS?", "lines": ["CHECK THESE 5", "*BEFORE YOU", "*SPEND A DOLLAR."], "sub": "Save this for your next campaign.", "dur": 4.2},
+  {"type": "bullets", "title": "CHECK FIRST:", "numbered": true, "items": [
+    ["The market", "Is anyone already buying this?"],
+    ["The audience", "Who buys, and what they care about"],
+    ["Your competitors", "What ads and offers they run now"],
+    ["Your offer", "Why they'd say yes to you"]], "dur": 7.6},
+  {"type": "big", "kicker": "And check", "big": "#5", "sub": "THE CREATIVE.", "checks": ["Does it show your offer?", "Does it speak to that audience?", "Would it stop your own scroll?"], "dur": 5.0},
+  {"type": "statement", "text": "I check all 5\nbefore your\nads go live.", "sub": "Then a report, on time, every week.", "dur": 4.0},
+  {"type": "cta", "logo": "outlaw", "kicker": "Meta ads, researched first", "headline": "Want all 5 checked for you?", "url": "outlawbuiltmedia@gmail.com", "button": "OR DM ME", "foot": "Meta Ads · White Label · Research · Weekly Reports", "dur": 6.0}
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "theme": "frickfake",
+ "slug": "frickfake-suggestion-box-you-decide",
+ "title": "On FrickFake, you vote on what gets built",
+ "angle": "suggestion box: you decide what gets built",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "QUICK QUESTION:",
+   "lines": [
+    "WHEN DID AN APP",
+    "LAST ASK YOU",
+    "*WHAT YOU WANT?"
+   ]
+  },
+  {
+   "type": "statement",
+   "text": "Most apps just change.\nNobody asks you.",
+   "sub": "FrickFake has a suggestion box."
+  },
+  {
+   "type": "bullets",
+   "title": "HOW IT WORKS",
+   "numbered": true,
+   "items": [
+    [
+     "Drop your idea",
+     "Right in the suggestion box"
+    ],
+    [
+     "Members vote",
+     "Real people, verified by a human"
+    ],
+    [
+     "The votes pick",
+     "What gets built next"
+    ]
+   ],
+   "dur": 6.4
+  },
+  {
+   "type": "big",
+   "kicker": "What should we build next?",
+   "big": "YOU",
+   "sub": "DECIDE.",
+   "checks": [
+    "Tell us in the comments",
+    "Or vote in the suggestion box"
+   ],
+   "dur": 6.0
+  },
+  {
+   "type": "cta",
+   "logo": "frickfake",
+   "kicker": "Real people only.",
+   "url": "frickfake-qizi.vercel.app",
+   "button": "ENROLL + DROP YOUR IDEA",
+   "foot": "First 100 members = founding members",
+   "dur": 6.5
+  }
+ ]
+}

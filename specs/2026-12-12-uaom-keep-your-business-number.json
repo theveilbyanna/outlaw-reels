@@ -1,0 +1,66 @@
+{
+ "theme": "uaom",
+ "slug": "uaom-keep-your-business-number",
+ "title": "Keep your number, add an AI receptionist",
+ "angle": "you keep your number",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "HVAC & PLUMBING OWNERS",
+   "lines": [
+    "Your number's",
+    "*on the truck."
+   ],
+   "sub": "Think AI means a new number?",
+   "dur": 3.8
+  },
+  {
+   "type": "xlist",
+   "title": "What you DON'T need",
+   "items": [
+    "New number",
+    "New cards",
+    "New truck wrap",
+    "A contract"
+   ],
+   "after": "You keep your number.",
+   "dur": 5.2
+  },
+  {
+   "type": "statement",
+   "text": "Same number. Every call & text answered, 24/7.",
+   "sub": "Answers questions. Books the job.",
+   "dur": 5.2
+  },
+  {
+   "type": "bullets",
+   "title": "How it starts",
+   "numbered": true,
+   "items": [
+    [
+     "$95 onboarding",
+     "I set it all up for you"
+    ],
+    [
+     "Test it yourself",
+     "Before it goes live"
+    ],
+    [
+     "Month to month",
+     "No contract"
+    ]
+   ],
+   "dur": 5.2
+  },
+  {
+   "type": "cta",
+   "logo": "uaom",
+   "kicker": "Keep your number",
+   "headline": "Same number.\nEvery call answered.",
+   "url": "ultimateaiofficemaster.com",
+   "button": "Book a free call",
+   "foot": "HVAC & plumbing \u00b7 Riverside County",
+   "dur": 5.0
+  }
+ ]
+}
