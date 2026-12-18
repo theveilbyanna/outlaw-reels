@@ -1,0 +1,62 @@
+{
+ "theme": "frickfake",
+ "slug": "frickfake-your-number-is-your-identity",
+ "title": "Username taken? On FrickFake you get a number",
+ "angle": "your number is your identity",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "EVERY NEW APP:",
+   "lines": [
+    "\"USERNAME",
+    "*TAKEN.\""
+   ],
+   "sub": "Try yourname_48213?"
+  },
+  {
+   "type": "statement",
+   "text": "On FrickFake,\nyou get a number.",
+   "sub": "Old-school messenger, rebuilt."
+  },
+  {
+   "type": "big",
+   "kicker": "Your number =",
+   "big": "YOU.",
+   "checks": [
+    "A real human verifies you first",
+    "No bots, no fake accounts",
+    "Nobody can DM you until you say yes"
+   ],
+   "dur": 6.2
+  },
+  {
+   "type": "bullets",
+   "title": "HOW TO GET YOURS",
+   "numbered": true,
+   "items": [
+    [
+     "Enroll",
+     "A real person checks you in"
+    ],
+    [
+     "Get your number",
+     "Yours. Not yourname_48213."
+    ],
+    [
+     "Make your profile",
+     "Profile song, Top 8, your colors"
+    ]
+   ],
+   "dur": 6.4
+  },
+  {
+   "type": "cta",
+   "logo": "frickfake",
+   "kicker": "Claim your number.",
+   "url": "frickfake-qizi.vercel.app",
+   "button": "ENROLL + GET YOUR NUMBER",
+   "foot": "Real people only. First 100 members = founding members",
+   "dur": 6.5
+  }
+ ]
+}

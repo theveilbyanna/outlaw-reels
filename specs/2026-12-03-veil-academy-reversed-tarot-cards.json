@@ -1,0 +1,57 @@
+{
+ "theme": "academy",
+ "slug": "veil-academy-reversed-tarot-cards",
+ "title": "Reversed tarot cards in one line",
+ "angle": "reversed cards in one line",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "Tarot for beginners",
+   "lines": [
+    "Pulled a card",
+    "*upside down?"
+   ],
+   "sub": "Reversed cards, in one line.",
+   "dur": 3.6,
+   "bg": "ch-tarot.webp"
+  },
+  {
+   "type": "statement",
+   "bg": "vt-hub.webp",
+   "text": "Same energy. Blocked, delayed or turned inward.",
+   "sub": "Not the opposite. Not bad news.",
+   "dur": 4.6
+  },
+  {
+   "type": "card",
+   "bg": "vt-world.webp",
+   "kicker": "Card of the day",
+   "name": "Ace of Vines",
+   "card": "web/23_ace_of_wands.webp",
+   "words": [
+    "Spark",
+    "Inspiration",
+    "Beginnings"
+   ],
+   "sub": "Vines = Wands. Upright: a new spark.",
+   "dur": 5.4
+  },
+  {
+   "type": "statement",
+   "bg": "hd-tarot.webp",
+   "text": "Reversed: a spark you can’t light yet.",
+   "sub": "Creative block. Slow start.",
+   "dur": 4.8
+  },
+  {
+   "type": "cta",
+   "logo": "academy",
+   "kicker": "Three words per card. All 78.",
+   "url": "theveil.quest/school",
+   "button": "Begin your first lesson",
+   "foot": "Word association · original deck · graduation certificate",
+   "dur": 5.8,
+   "bg": "vt-gate.webp"
+  }
+ ]
+}

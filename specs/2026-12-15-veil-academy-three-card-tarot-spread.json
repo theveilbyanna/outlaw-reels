@@ -1,0 +1,56 @@
+{
+ "theme": "academy",
+ "slug": "veil-academy-three-card-tarot-spread",
+ "title": "The easiest tarot spread: just 3 cards",
+ "angle": "a simple 3-card spread",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "ch-school.webp",
+   "kicker": "Tarot for beginners",
+   "lines": ["New to tarot?", "*Pull 3 cards."],
+   "sub": "The easiest spread there is.",
+   "dur": 3.6
+  },
+  {
+   "type": "bullets",
+   "bg": "vt-hub.webp",
+   "title": "The 3-card spread",
+   "numbered": true,
+   "items": [
+    ["Past", "What brought you here"],
+    ["Present", "Where you stand now"],
+    ["Next step", "What to do about it"]
+   ],
+   "foot": "Shuffle · ask one question · lay them left to right",
+   "dur": 5.6
+  },
+  {
+   "type": "card",
+   "bg": "vt-world.webp",
+   "kicker": "Card of the day",
+   "name": "The Hermit",
+   "card": "web/10_the_hermit.webp",
+   "words": ["Lantern", "Solitude", "Wisdom"],
+   "sub": "In the Next step spot: get quiet, then decide.",
+   "dur": 5.4
+  },
+  {
+   "type": "statement",
+   "bg": "hd-tarot.webp",
+   "text": "Read the 3 cards as one story.",
+   "sub": "Not three separate answers.",
+   "dur": 4.2
+  },
+  {
+   "type": "cta",
+   "bg": "vt-gate.webp",
+   "logo": "academy",
+   "kicker": "Learn all 78 with 3 words each",
+   "url": "theveil.quest/school",
+   "button": "Begin your first lesson",
+   "foot": "Word association · original deck · spreads · graduation certificate",
+   "dur": 5.8
+  }
+ ]
+}
