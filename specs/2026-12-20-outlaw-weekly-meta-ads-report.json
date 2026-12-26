@@ -1,0 +1,69 @@
+{
+ "theme": "outlaw",
+ "slug": "outlaw-weekly-meta-ads-report",
+ "title": "When's your next Meta ads report?",
+ "angle": "the weekly report you actually get",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "PAYING FOR META ADS?",
+   "lines": [
+    "WHEN'S YOUR",
+    "*NEXT REPORT?"
+   ],
+   "sub": "If you have to ask, that's a problem.",
+   "dur": 4.2
+  },
+  {
+   "type": "chat",
+   "title": "SOUND FAMILIAR?",
+   "messages": [
+    [
+     "me",
+     "Hey! How are the ads doing?"
+    ],
+    [
+     "me",
+     "Any numbers this week?"
+    ],
+    [
+     "me",
+     "Hello??"
+    ],
+    [
+     "them",
+     "Report's coming soon!"
+    ]
+   ],
+   "dur": 5.6
+  },
+  {
+   "type": "big",
+   "kicker": "With me, you get",
+   "big": "WEEKLY",
+   "sub": "REPORTS. ON TIME.",
+   "checks": [
+    "Every week, no chasing",
+    "Facebook + Instagram ads",
+    "White label for agencies"
+   ],
+   "dur": 5.0
+  },
+  {
+   "type": "statement",
+   "text": "Research first.\nThen a report\nevery week.",
+   "sub": "Market · audience · competitors · offer · creative",
+   "dur": 4.4
+  },
+  {
+   "type": "cta",
+   "logo": "outlaw",
+   "kicker": "Meta ads with weekly reports",
+   "headline": "Stop chasing reports.",
+   "url": "outlawbuiltmedia@gmail.com",
+   "button": "OR DM ME",
+   "foot": "Meta Ads · White Label · Research · Weekly Reports",
+   "dur": 6.0
+  }
+ ]
+}

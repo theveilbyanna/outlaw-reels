@@ -1,0 +1,76 @@
+{
+ "theme": "pocket",
+ "slug": "pocket-built-what-i-built-on-my-phone",
+ "title": "What can you build on a cracked phone?",
+ "angle": "what I built on my phone (The Veil, FrickFake, apps)",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "REAL QUESTION:",
+   "lines": [
+    "WHAT CAN YOU",
+    "BUILD ON A",
+    "*CRACKED PHONE?"
+   ],
+   "sub": "Here's what I built on mine.",
+   "dur": 4.0
+  },
+  {
+   "type": "bullets",
+   "title": "BUILT ON MY PHONE:",
+   "items": [
+    [
+     "The Veil",
+     "A divination site. Free readings daily."
+    ],
+    [
+     "FrickFake",
+     "A social network for real people only."
+    ],
+    [
+     "My own apps",
+     "Built and shipped from my phone."
+    ]
+   ],
+   "foot": "One cracked Android phone. No laptop.",
+   "dur": 6.4
+  },
+  {
+   "type": "statement",
+   "text": "Your phone isn't\nwhat's holding\nyou back.",
+   "sub": "Mine is cracked. It still shipped all of it.",
+   "dur": 4.4
+  },
+  {
+   "type": "bullets",
+   "title": "MY 3 FREE STEPS:",
+   "numbered": true,
+   "items": [
+    [
+     "Build it with AI",
+     "Describe it. AI writes the code."
+    ],
+    [
+     "Save it on GitHub",
+     "Free. Right from your browser."
+    ],
+    [
+     "Go live on Vercel",
+     "Free hosting. A real link."
+    ]
+   ],
+   "foot": "Every step is in the book.",
+   "dur": 6.4
+  },
+  {
+   "type": "cta",
+   "logo": "pocket",
+   "kicker": "Your turn. Start on the phone you have.",
+   "headline": "Get the book.",
+   "url": "payhip.com/b/c1Elt",
+   "button": "GET THE BOOK · LINK IN BIO",
+   "foot": "10 lessons + a bonus · 39 pages",
+   "dur": 6.4
+  }
+ ]
+}

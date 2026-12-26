@@ -1,0 +1,81 @@
+{
+ "theme": "frickfake",
+ "slug": "frickfake-catfish-proof-dms",
+ "title": "Who's really behind that DM? Catfish-proof DMs",
+ "angle": "catfish-proof DMs",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "CATFISH CHECK:",
+   "lines": [
+    "WHO'S REALLY",
+    "BEHIND THAT",
+    "*DM?"
+   ],
+   "sub": "A profile pic is not proof.",
+   "dur": 4.2
+  },
+  {
+   "type": "chat",
+   "title": "SOUND FAMILIAR?",
+   "messages": [
+    [
+     "them",
+     "hey stranger"
+    ],
+    [
+     "them",
+     "you seem really sweet"
+    ],
+    [
+     "them",
+     "my camera is broken lol"
+    ],
+    [
+     "them",
+     "can you send me a gift card?"
+    ],
+    [
+     "me",
+     "...who ARE you?"
+    ]
+   ],
+   "dur": 6.0
+  },
+  {
+   "type": "statement",
+   "text": "On FrickFake, a real human verifies every new member.",
+   "sub": "Before they ever get in.",
+   "dur": 4.5
+  },
+  {
+   "type": "bullets",
+   "title": "CATFISH-PROOF DMS",
+   "numbered": true,
+   "items": [
+    [
+     "A real person checks every member",
+     "No bots. No fake accounts."
+    ],
+    [
+     "Nobody can DM you",
+     "until you say yes"
+    ],
+    [
+     "Your own FrickFake number",
+     "Your number is your identity"
+    ]
+   ],
+   "dur": 6.5
+  },
+  {
+   "type": "cta",
+   "logo": "frickfake",
+   "kicker": "If you're real, you're in.",
+   "url": "frickfake-qizi.vercel.app",
+   "button": "GET YOUR NUMBER",
+   "foot": "First 100 members = founding members",
+   "dur": 6.0
+  }
+ ]
+}

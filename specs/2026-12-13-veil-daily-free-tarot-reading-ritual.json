@@ -1,0 +1,71 @@
+{
+ "theme": "veil",
+ "slug": "veil-daily-free-tarot-reading-ritual",
+ "title": "First sip, then one card: a daily reading ritual",
+ "angle": "daily free reading ritual",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "ch-tealeaf.webp",
+   "kicker": "Your new morning ritual",
+   "lines": [
+    "First sip.",
+    "*Then one card."
+   ],
+   "sub": "Before the day gets loud.",
+   "dur": 4.0
+  },
+  {
+   "type": "bullets",
+   "bg": "ch-tarot.webp",
+   "title": "The daily ritual",
+   "numbered": true,
+   "items": [
+    [
+     "Ask one question",
+     "Keep it about today."
+    ],
+    [
+     "Pull one card",
+     "Trust the first word you feel."
+    ],
+    [
+     "Write one line",
+     "Read it again tonight."
+    ]
+   ],
+   "foot": "Same time. Every day.",
+   "dur": 6.8
+  },
+  {
+   "type": "statement",
+   "bg": "crystal-ball.webp",
+   "text": "No deck? No problem.",
+   "sub": "Your cards are waiting online.",
+   "dur": 3.8
+  },
+  {
+   "type": "big",
+   "bg": "vt-hub.webp",
+   "kicker": "Every room · every day",
+   "big": "FREE",
+   "sub": "One free reading in every room",
+   "checks": [
+    "Tarot & runes",
+    "Tea leaves & palm",
+    "Crystal ball & astrology",
+    "The Animal Oracle"
+   ],
+   "dur": 5.4
+  },
+  {
+   "type": "cta",
+   "logo": "veil",
+   "kicker": "Start your ritual today",
+   "headline": "Pull today's card",
+   "url": "theveil.quest",
+   "button": "Get your free reading",
+   "dur": 6.0
+  }
+ ]
+}

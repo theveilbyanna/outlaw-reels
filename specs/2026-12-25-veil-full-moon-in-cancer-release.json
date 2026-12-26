@@ -1,0 +1,13 @@
+{
+ "theme": "veil",
+ "slug": "veil-full-moon-in-cancer-release",
+ "title": "Full moon in Cancer: big feelings at the table?",
+ "angle": "full moon prompts (full moon in Cancer, holiday week)",
+ "scenes": [
+  {"type": "hook", "bg": "crystal-ball.webp", "kicker": "Full moon in Cancer", "lines": ["Big feelings", "*at the table?"], "sub": "Blame the full moon.", "dur": 4.2},
+  {"type": "statement", "bg": "ch-astrology.webp", "text": "Cancer rules home, family and the heart.", "sub": "This week's full moon lights up all three.", "dur": 4.6},
+  {"type": "xlist", "bg": "crystal-swirl.webp", "title": "Let the full moon take", "items": ["Old grudges", "Guilt", "Holiday stress", "Overthinking"], "after": "Keep the love. Release the rest.", "dur": 5.8},
+  {"type": "statement", "bg": "ch-tarot.webp", "text": "Then ask the cards: what does my heart need?", "sub": "One free reading in every room, every day.", "dur": 4.8},
+  {"type": "cta", "logo": "veil", "kicker": "Bring your question", "headline": "Step through The Veil", "url": "theveil.quest", "button": "Get your free reading", "dur": 6.0}
+ ]
+}

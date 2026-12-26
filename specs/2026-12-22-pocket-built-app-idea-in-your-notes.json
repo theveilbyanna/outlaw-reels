@@ -1,0 +1,52 @@
+{
+ "theme": "pocket",
+ "slug": "pocket-built-app-idea-in-your-notes",
+ "title": "That app idea in your Notes app? Build it on your phone",
+ "angle": "if I can do it on this phone, anyone can (the app idea sitting in your Notes)",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "BE HONEST:",
+   "lines": [
+    "STILL GOT THAT",
+    "APP IDEA IN",
+    "*YOUR NOTES?"
+   ],
+   "sub": "Build it on the same phone.",
+   "dur": 4.4
+  },
+  {
+   "type": "xlist",
+   "title": "WHAT I DIDN'T HAVE",
+   "items": [
+    "A laptop",
+    "A bootcamp",
+    "A dev budget"
+   ],
+   "after": "Just a cracked Android phone.",
+   "dur": 5.0
+  },
+  {
+   "type": "statement",
+   "text": "AI wrote the code.\nGitHub saved it.\nVercel put it live.",
+   "sub": "Free tools. All from my phone.",
+   "dur": 5.0
+  },
+  {
+   "type": "statement",
+   "text": "The Veil. FrickFake.\nMy apps.\nAll built on this phone.",
+   "sub": "If I can do it on this phone, you can on yours.",
+   "dur": 5.6
+  },
+  {
+   "type": "cta",
+   "logo": "pocket",
+   "kicker": "39 pages · 10 lessons + a bonus",
+   "headline": "Ship that idea.",
+   "url": "payhip.com/b/c1Elt",
+   "button": "GET THE BOOK · LINK IN BIO",
+   "foot": "Phone Founder Bundle: book + Pocket App Builder",
+   "dur": 7.0
+  }
+ ]
+}

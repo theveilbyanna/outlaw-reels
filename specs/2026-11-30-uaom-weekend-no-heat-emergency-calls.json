@@ -1,0 +1,9 @@
+{"theme": "uaom", "slug": "uaom-weekend-no-heat-emergency-calls", "title": "No heat on a Sunday night: who answers?",
+ "angle": "weekend emergencies (no heat, active leak, no hot water)",
+ "scenes": [
+  {"type": "hook", "kicker": "HVAC & PLUMBING OWNERS", "lines": ["No heat.", "No hot water.", "*Sunday night."], "sub": "Who answers your phone?", "dur": 4.0},
+  {"type": "chat", "title": "Sample call · Sunday 9:40 PM", "messages": [["them", "No heat and it's freezing in here. Can someone come?"], ["me", "So sorry! I can book that. What's your name?"], ["them", "Dave, in Menifee."], ["me", "You're booked: Monday, 8 AM. The tech will call first."]], "dur": 7.0},
+  {"type": "bullets", "title": "Your AI front desk, 24/7", "items": [["Answers every call & text", "Nights and weekends"], ["Books the job", "Straight into your calendar"], ["You keep your number", "The one customers already call"]], "dur": 5.5},
+  {"type": "big", "kicker": "Get set up for", "big": "$95", "sub": "ONBOARDING", "checks": ["I set it all up for you", "Test it before it goes live", "Month to month. No contract."], "dur": 4.8},
+  {"type": "cta", "logo": "uaom", "headline": "Never miss a weekend call.", "url": "ultimateaiofficemaster.com", "button": "Book a free call", "foot": "HVAC & plumbing · Riverside County", "dur": 5.0}
+ ]}
