@@ -1,0 +1,10 @@
+{"theme": "uaom", "slug": "uaom-on-the-job-phone-ringing", "title": "On a roof when the phone rings?",
+ "angle": "on a roof / under a sink and the phone rings",
+ "scenes": [
+  {"type": "hook", "kicker": "HVAC & PLUMBING OWNERS", "lines": ["On a roof.", "Under a sink.", "*Phone ringing."], "sub": "Hands full. Can't pick up.", "dur": 3.8},
+  {"type": "xlist", "title": "Your options right now", "items": ["Let it ring", "Send it to voicemail", "Stop the job to answer"], "after": "Or let your AI front desk pick up.", "dur": 4.8},
+  {"type": "chat", "title": "Sample text · you're on a roof", "messages": [["them", "Water heater's leaking. Can someone come today?"], ["me", "I can help! 2 PM today is open. Your name?"], ["them", "Lisa, in Corona."], ["me", "You're booked for 2 PM, Lisa. The tech will call first."]], "dur": 6.8},
+  {"type": "bullets", "title": "While your hands are full", "items": [["Answers every call & text", "Nights, weekends, mid-job"], ["Answers questions your way", "The way you would"], ["Books the job", "Straight into your calendar"]], "dur": 5.0},
+  {"type": "big", "kicker": "Get set up for", "big": "$95", "sub": "ONBOARDING", "checks": ["I set it all up for you", "You keep your number", "Test it before it goes live", "Month to month. No contract."], "dur": 4.6},
+  {"type": "cta", "logo": "uaom", "kicker": "24/7 AI receptionist", "headline": "Keep working.\nIt picks up.", "url": "ultimateaiofficemaster.com", "button": "Book a free call", "foot": "HVAC & plumbing · Riverside County", "dur": 4.8}
+ ]}

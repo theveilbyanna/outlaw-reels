@@ -1,0 +1,56 @@
+{
+ "theme": "academy",
+ "slug": "veil-academy-winter-solstice-tarot-journal-prompt",
+ "title": "Winter solstice tarot: one card, one journal prompt",
+ "angle": "journal prompt",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "hd-astrology.webp",
+   "kicker": "Winter solstice",
+   "lines": ["Longest night", "*of the year."],
+   "sub": "One card. One journal prompt.",
+   "dur": 3.6
+  },
+  {
+   "type": "bullets",
+   "bg": "vt-hub.webp",
+   "title": "Tonight's ritual",
+   "numbered": true,
+   "items": [
+    ["Shuffle", "Breathe out the year"],
+    ["Pull one card", "Just one"],
+    ["Write one line", "Use the prompt below"]
+   ],
+   "foot": "Tarot journaling for beginners",
+   "dur": 5.4
+  },
+  {
+   "type": "card",
+   "bg": "vt-world.webp",
+   "kicker": "Card of the day",
+   "name": "The Sun",
+   "card": "web/20_the_sun.webp",
+   "words": ["Sun", "Joy", "Vitality"],
+   "sub": "After the longest night, the light returns.",
+   "dur": 5.4
+  },
+  {
+   "type": "statement",
+   "bg": "hd-tarot.webp",
+   "text": "What do I want to grow as the days get longer?",
+   "sub": "Today's journal prompt. One line is enough.",
+   "dur": 4.8
+  },
+  {
+   "type": "cta",
+   "bg": "vt-gate.webp",
+   "logo": "academy",
+   "kicker": "Learn all 78 with 3 words each",
+   "url": "theveil.quest/school",
+   "button": "Begin your first lesson",
+   "foot": "Word association · original deck · drills · graduation certificate",
+   "dur": 5.8
+  }
+ ]
+}

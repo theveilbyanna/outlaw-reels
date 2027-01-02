@@ -1,0 +1,13 @@
+{
+ "theme": "veil",
+ "slug": "veil-pick-a-card-free-tarot-reading",
+ "title": "Pick a card: 1, 2 or 3?",
+ "angle": "pick a card (choice scenes)",
+ "scenes": [
+  {"type": "hook", "bg": "ch-cartomancy.webp", "kicker": "Pick a card", "lines": ["1, 2 or 3?", "*Lock it in."], "sub": "No switching later.", "dur": 4.0},
+  {"type": "card", "bg": "vt-world.webp", "kicker": "Card 1", "name": "The Star", "card": "web/18_the_star.webp", "words": ["Hope", "Healing", "Renewal"], "sub": "Your message: let hope back in.", "dur": 5.2},
+  {"type": "card", "bg": "ch-tarot.webp", "kicker": "Card 2", "name": "Strength", "card": "web/09_strength.webp", "words": ["Courage", "Patience", "Heart"], "sub": "Your message: soft is not weak.", "dur": 5.2},
+  {"type": "card", "bg": "vt-gate.webp", "kicker": "Card 3", "name": "The Chariot", "card": "web/08_the_chariot.webp", "words": ["Drive", "Willpower", "Direction"], "sub": "Your message: pick a road and go.", "dur": 5.2},
+  {"type": "cta", "logo": "veil", "kicker": "Comment the card you picked", "headline": "Now pull yours", "url": "theveil.quest", "button": "Get your free reading", "dur": 6.0}
+ ]
+}

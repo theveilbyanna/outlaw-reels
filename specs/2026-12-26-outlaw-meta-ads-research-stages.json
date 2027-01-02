@@ -1,0 +1,75 @@
+{
+ "theme": "outlaw",
+ "slug": "outlaw-meta-ads-research-stages",
+ "title": "Meta ads research, every stage",
+ "angle": "what \"all stages of research\" means",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "META ADS",
+   "lines": [
+    "RUNNING ADS",
+    "*ON A HUNCH?"
+   ],
+   "sub": "Here's what research before launch looks like.",
+   "dur": 3.4
+  },
+  {
+   "type": "xlist",
+   "title": "NOT THIS:",
+   "items": [
+    "Guess the audience",
+    "Copy a competitor",
+    "Hit boost and hope"
+   ],
+   "after": "Research every stage first.",
+   "dur": 4.4
+  },
+  {
+   "type": "bullets",
+   "title": "THE RESEARCH:",
+   "numbered": true,
+   "items": [
+    [
+     "Market",
+     "Who's buying in your space"
+    ],
+    [
+     "Audience",
+     "What they care about"
+    ],
+    [
+     "Competitors",
+     "Their ads, offers and angles"
+    ],
+    [
+     "Offer",
+     "Why they'd pick you"
+    ]
+   ],
+   "dur": 6.0
+  },
+  {
+   "type": "big",
+   "kicker": "Stage 5",
+   "big": "CREATIVE",
+   "sub": "Built from what the research found.",
+   "checks": [
+    "Facebook + Instagram ads",
+    "White label for agencies",
+    "Weekly reports, on time"
+   ],
+   "dur": 5.0
+  },
+  {
+   "type": "cta",
+   "logo": "outlaw",
+   "kicker": "Research first. Then ads.",
+   "headline": "Now taking clients.",
+   "url": "outlawbuiltmedia@gmail.com",
+   "button": "OR DM ME",
+   "foot": "Meta Ads · White Label · Research · Weekly Reports",
+   "dur": 5.5
+  }
+ ]
+}

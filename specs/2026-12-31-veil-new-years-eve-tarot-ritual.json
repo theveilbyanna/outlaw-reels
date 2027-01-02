@@ -1,0 +1,58 @@
+{
+ "theme": "veil",
+ "slug": "veil-new-years-eve-tarot-ritual",
+ "title": "New Year's Eve ritual: three free readings before midnight",
+ "angle": "New Year's Eve ritual (three rooms before midnight)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "vt-gate.webp",
+   "kicker": "New Year's Eve",
+   "lines": [
+    "Leave 2026",
+    "*behind."
+   ],
+   "sub": "Carry one question into 2027."
+  },
+  {
+   "type": "bullets",
+   "bg": "vt-hub.webp",
+   "title": "Before midnight",
+   "numbered": true,
+   "items": [
+    [
+     "Tarot",
+     "One card: what stays in 2026?"
+    ],
+    [
+     "Runes",
+     "One rune: what comes with me?"
+    ],
+    [
+     "Tea leaves",
+     "Read your last cup of the year"
+    ]
+   ]
+  },
+  {
+   "type": "statement",
+   "bg": "ch-crystal.webp",
+   "text": "Free tonight. Free again tomorrow.",
+   "sub": "One free reading in every room, every day"
+  },
+  {
+   "type": "statement",
+   "bg": "crystal-ball.webp",
+   "text": "What's your one word for 2027?",
+   "sub": "Pull a card. See what it says."
+  },
+  {
+   "type": "cta",
+   "logo": "veil",
+   "kicker": "Ring in 2027 at The Veil",
+   "headline": "Free reading",
+   "url": "theveil.quest",
+   "foot": "Tarot · Runes · Astrology · Tea Leaf · Palm · Crystal Ball"
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "theme": "frickfake",
+ "slug": "frickfake-bots-vs-real-people",
+ "title": "Bots vs. real people: who's in your feed?",
+ "angle": "bots vs. real people",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "QUICK QUESTION:",
+   "lines": [
+    "HOW MANY OF",
+    "YOUR FOLLOWERS",
+    "*ARE REAL?"
+   ]
+  },
+  {
+   "type": "xlist",
+   "title": "TIRED OF:",
+   "items": [
+    "bot followers",
+    "fake accounts",
+    "spam DMs",
+    "catfish",
+    "\"is this a bot?\""
+   ],
+   "after": "Same. So FrickFake is real people only."
+  },
+  {
+   "type": "bullets",
+   "title": "HOW IT STAYS REAL",
+   "numbered": true,
+   "items": [
+    [
+     "A real human checks you",
+     "Every new member. No bots get in."
+    ],
+    [
+     "Your own FrickFake number",
+     "Your number is your identity."
+    ],
+    [
+     "No DMs until you say yes",
+     "Nobody gets through uninvited."
+    ]
+   ]
+  },
+  {
+   "type": "statement",
+   "text": "No bots here.\nJust real people.",
+   "sub": "If you're real, you're in."
+  },
+  {
+   "type": "cta",
+   "logo": "frickfake",
+   "kicker": "Real people only.",
+   "url": "frickfake-qizi.vercel.app",
+   "button": "GET YOUR NUMBER",
+   "foot": "First 100 = founding members"
+  }
+ ]
+}

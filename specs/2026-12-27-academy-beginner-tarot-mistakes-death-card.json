@@ -1,0 +1,63 @@
+{
+ "theme": "academy",
+ "slug": "academy-beginner-tarot-mistakes-death-card",
+ "title": "3 tarot mistakes beginners make (and the Death card)",
+ "angle": "beginner mistakes",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "Tarot for beginners",
+   "lines": [
+    "3 tarot mistakes",
+    "*beginners make"
+   ],
+   "sub": "Number 2 scares everyone."
+  },
+  {
+   "type": "bullets",
+   "title": "Don't do this",
+   "numbered": true,
+   "items": [
+    [
+     "Memorizing 78 meanings",
+     "Learn 3 anchor words per card"
+    ],
+    [
+     "Panicking at Death",
+     "It's about endings, not dying"
+    ],
+    [
+     "Asking the same question again",
+     "Pull once. Sit with the answer."
+    ]
+   ]
+  },
+  {
+   "type": "card",
+   "bg": "vt-world.webp",
+   "kicker": "Card of the day",
+   "name": "Death",
+   "card": "web/14_death.webp",
+   "words": [
+    "Ending",
+    "Change",
+    "Renewal"
+   ],
+   "sub": "A chapter closes. Room for the next."
+  },
+  {
+   "type": "statement",
+   "bg": "ch-tarot.webp",
+   "text": "The year is ending. What chapter are you ready to close?",
+   "sub": "Pull one card and ask."
+  },
+  {
+   "type": "cta",
+   "logo": "academy",
+   "kicker": "Learn all 78 with 3 words each",
+   "url": "theveil.quest/school",
+   "foot": "Word association · original deck · graduation certificate",
+   "button": "Begin your first lesson"
+  }
+ ]
+}

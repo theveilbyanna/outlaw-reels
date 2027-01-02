@@ -1,0 +1,64 @@
+{
+ "theme": "uaom",
+ "slug": "uaom-missed-call-missed-job",
+ "title": "A missed call is a missed job",
+ "angle": "missed call = missed job",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "HVAC & PLUMBING OWNERS",
+   "lines": [
+    "They called.",
+    "*You missed it."
+   ],
+   "sub": "Who do they call next?"
+  },
+  {
+   "type": "statement",
+   "text": "Missed call? That's a missed job.",
+   "sub": "Unless someone picks up."
+  },
+  {
+   "type": "chat",
+   "title": "Sample call, answered by UAOM",
+   "messages": [
+    [
+     "them",
+     "Hi, my water heater is leaking. Can someone come out?"
+    ],
+    [
+     "me",
+     "Yes, we can help. I have 9:00 AM tomorrow. Want it?"
+    ],
+    [
+     "them",
+     "Yes please!"
+    ],
+    [
+     "me",
+     "You're booked for 9 AM. What's the address?"
+    ]
+   ]
+  },
+  {
+   "type": "big",
+   "kicker": "Get set up for",
+   "big": "$95",
+   "sub": "ONBOARDING",
+   "checks": [
+    "Answers every call & text, 24/7",
+    "You keep your number",
+    "Test it before it goes live",
+    "Month to month. No contract."
+   ]
+  },
+  {
+   "type": "cta",
+   "logo": "uaom",
+   "headline": "Never miss another call.",
+   "url": "ultimateaiofficemaster.com",
+   "button": "Book a free call",
+   "foot": "HVAC & plumbing \u00b7 Riverside County"
+  }
+ ]
+}

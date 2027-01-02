@@ -1,0 +1,67 @@
+{
+ "theme": "academy",
+ "slug": "academy-card-of-the-day-the-magician",
+ "title": "Tarot card of the day: The Magician for a new year start",
+ "angle": "card of the day (The Magician, new year goals)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "ch-tarot.webp",
+   "kicker": "Tarot card of the day",
+   "lines": [
+    "New year goal",
+    "*still a wish?"
+   ],
+   "sub": "Meet The Magician."
+  },
+  {
+   "type": "card",
+   "bg": "vt-world.webp",
+   "kicker": "Card of the day",
+   "name": "The Magician",
+   "card": "web/02_the_magician.webp",
+   "words": [
+    "Will",
+    "Tools",
+    "Action"
+   ],
+   "sub": "Three words. That's the lesson."
+  },
+  {
+   "type": "bullets",
+   "bg": "vt-hub.webp",
+   "title": "Remember it like this",
+   "numbered": true,
+   "items": [
+    [
+     "Will",
+     "Decide what you want"
+    ],
+    [
+     "Tools",
+     "Use what you already have"
+    ],
+    [
+     "Action",
+     "Take the first step today"
+    ]
+   ],
+   "dur": 6.6
+  },
+  {
+   "type": "statement",
+   "bg": "vt-gate.webp",
+   "text": "All 78 cards get three words like these.",
+   "sub": "Word association · Anna's original deck"
+  },
+  {
+   "type": "cta",
+   "logo": "academy",
+   "kicker": "The Veil Academy · Tarot School",
+   "url": "theveil.quest/school",
+   "button": "Begin your first lesson",
+   "foot": "Lessons · drills · spreads · graduation certificate",
+   "dur": 6.2
+  }
+ ]
+}

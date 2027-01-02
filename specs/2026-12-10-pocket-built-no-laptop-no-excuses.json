@@ -1,0 +1,44 @@
+{
+ "theme": "pocket",
+ "slug": "pocket-built-no-laptop-no-excuses",
+ "title": "No laptop? No excuses.",
+ "angle": "no laptop, no excuses",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "BE HONEST:",
+   "lines": ["NO LAPTOP?", "*NO EXCUSES."],
+   "sub": "I built everything on a cracked phone.",
+   "dur": 3.6
+  },
+  {
+   "type": "chat",
+   "title": "THE VOICE IN YOUR HEAD:",
+   "messages": [
+    ["them", "I don't have a laptop."],
+    ["me", "Me neither. Just a cracked Android."],
+    ["them", "But I can't code."],
+    ["me", "Describe it. AI writes the code."],
+    ["them", "Hosting costs money."],
+    ["me", "GitHub + Vercel. Both free."]
+   ],
+   "dur": 8.6
+  },
+  {
+   "type": "statement",
+   "text": "If I can do it\non this phone,\nanyone can.",
+   "sub": "The Veil. FrickFake. My apps. All built right here.",
+   "dur": 4.4
+  },
+  {
+   "type": "cta",
+   "logo": "pocket",
+   "kicker": "Start on the phone you already have.",
+   "headline": "Get the book.",
+   "url": "payhip.com/b/c1Elt",
+   "button": "GET THE BOOK · LINK IN BIO",
+   "foot": "10 lessons + a bonus · 39 pages",
+   "dur": 6.4
+  }
+ ]
+}

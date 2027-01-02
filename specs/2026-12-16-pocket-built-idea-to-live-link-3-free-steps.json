@@ -1,0 +1,55 @@
+{
+ "theme": "pocket",
+ "slug": "pocket-built-idea-to-live-link-3-free-steps",
+ "title": "Idea to live link in 3 free steps",
+ "angle": "3 free steps",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "SAVE THIS:",
+   "lines": ["FROM IDEA", "*TO A LIVE LINK", "IN 3 FREE STEPS."],
+   "sub": "Straight from your phone.",
+   "dur": 4.0
+  },
+  {
+   "type": "big",
+   "kicker": "STEP 1",
+   "big": "BUILD",
+   "sub": "WITH AI",
+   "checks": ["Describe your app in plain words", "AI writes the code"],
+   "dur": 4.2
+  },
+  {
+   "type": "big",
+   "kicker": "STEP 2",
+   "big": "SAVE",
+   "sub": "ON GITHUB · FREE",
+   "checks": ["Your code, stored in one place", "Right from your phone's browser"],
+   "dur": 4.2
+  },
+  {
+   "type": "big",
+   "kicker": "STEP 3",
+   "big": "LAUNCH",
+   "sub": "ON VERCEL · FREE",
+   "checks": ["Free hosting", "A real link you can share"],
+   "dur": 4.2
+  },
+  {
+   "type": "statement",
+   "text": "That's how I shipped\nThe Veil and FrickFake\non a cracked Android.",
+   "sub": "No laptop. No dev budget.",
+   "dur": 4.4
+  },
+  {
+   "type": "cta",
+   "logo": "pocket",
+   "kicker": "Every step, in plain words:",
+   "headline": "Get the book.",
+   "url": "payhip.com/b/c1Elt",
+   "button": "GET THE BOOK · LINK IN BIO",
+   "foot": "10 lessons + a bonus posting machine lesson",
+   "dur": 6.4
+  }
+ ]
+}

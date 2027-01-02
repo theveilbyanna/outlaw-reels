@@ -1,0 +1,45 @@
+{
+ "theme": "pocket",
+ "slug": "pocket-built-new-year-build-the-thing",
+ "title": "2027 resolution: build the thing, on your phone",
+ "angle": "new year resolution: what's inside the book (10 lessons + bonus posting machine lesson)",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "2027 RESOLUTION:",
+   "lines": ["BUILD THE", "*THING."],
+   "sub": "On the phone already in your hand.",
+   "dur": 3.8
+  },
+  {
+   "type": "statement",
+   "text": "I built The Veil\nand FrickFake\non a cracked Android.",
+   "sub": "No laptop. No bootcamp. No dev budget.",
+   "dur": 4.6
+  },
+  {
+   "type": "big",
+   "kicker": "So I wrote the playbook",
+   "big": "10",
+   "sub": "LESSONS + A BONUS",
+   "checks": ["39 pages, start to finish", "Build it with AI", "Save it on GitHub, free", "Go live on Vercel, free"],
+   "dur": 5.6
+  },
+  {
+   "type": "statement",
+   "text": "Bonus lesson:\nbuild your own\nposting machine.",
+   "sub": "Because people have to see it.",
+   "dur": 4.8
+  },
+  {
+   "type": "cta",
+   "logo": "pocket",
+   "kicker": "New year. Same phone.",
+   "headline": "Build the thing.",
+   "url": "payhip.com/b/c1Elt",
+   "button": "GET THE BOOK · LINK IN BIO",
+   "foot": "Phone Founder Bundle: book + Pocket App Builder",
+   "dur": 6.6
+  }
+ ]
+}

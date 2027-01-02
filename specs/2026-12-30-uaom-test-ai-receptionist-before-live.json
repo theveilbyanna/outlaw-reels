@@ -1,0 +1,22 @@
+{
+ "theme": "uaom",
+ "slug": "uaom-test-ai-receptionist-before-live",
+ "title": "Nervous about AI answering your phone? Test it first",
+ "angle": "test it before it goes live",
+ "scenes": [
+  {"type": "hook", "kicker": "HVAC & PLUMBING OWNERS", "lines": ["Nervous about", "*AI answering", "your phone?"], "sub": "Good. You test it first.", "dur": 3.8},
+  {"type": "bullets", "title": "How it goes live", "numbered": true, "items": [
+    ["I set it up for you", "Your hours, your services, your answers"],
+    ["You test it", "Call it and text it yourself"],
+    ["It goes live", "Only after you've tried it"]
+   ], "dur": 6.0},
+  {"type": "chat", "title": "Sample test call · you call it first", "messages": [
+    ["them", "Hi, my water heater is leaking. Can someone come out?"],
+    ["me", "I'm sorry! I can book that for you. What's your name?"],
+    ["them", "Mike. Thanks."],
+    ["me", "You're booked, Mike. We'll call before we arrive."]
+   ], "dur": 7.5},
+  {"type": "big", "kicker": "Get set up for", "big": "$95", "sub": "ONBOARDING", "checks": ["I set it all up for you", "You test it before it goes live", "You keep your number", "Month to month. No contract."], "dur": 5.5},
+  {"type": "cta", "logo": "uaom", "kicker": "TRY IT BEFORE YOUR CUSTOMERS DO", "headline": "Test it first.", "url": "ultimateaiofficemaster.com", "button": "Book a free call", "foot": "HVAC & plumbing · Riverside County", "dur": 5.5}
+ ]
+}

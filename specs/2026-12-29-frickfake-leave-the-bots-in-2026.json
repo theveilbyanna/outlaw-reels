@@ -1,0 +1,50 @@
+{
+ "theme": "frickfake",
+ "slug": "frickfake-leave-the-bots-in-2026",
+ "title": "New year, real people: leave the bots in 2026",
+ "angle": "new year, real people only (founding members: be one of the first 100)",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "NEW YEAR, NEW FEED:",
+   "lines": ["LEAVE THE BOTS", "*IN 2026."],
+   "sub": "Start 2027 with real people only.",
+   "dur": 4.0
+  },
+  {
+   "type": "xlist",
+   "title": "NOT COMING TO 2027:",
+   "items": ["bots", "scammers", "catfish", "fake accounts", "unwanted DMs"],
+   "after": "A real human verifies every new member.",
+   "dur": 5.6
+  },
+  {
+   "type": "bullets",
+   "title": "YOUR 2027 FEED",
+   "items": [
+    ["Real people only", "If you're real, you're in."],
+    ["No DMs until you say yes", "Strangers can't even knock"],
+    ["Buddy list + away messages", "The old-school messenger, rebuilt"],
+    ["Your profile, your way", "Profile song, Top 8, your colors"]
+   ],
+   "dur": 6.8
+  },
+  {
+   "type": "big",
+   "kicker": "The first",
+   "big": "100",
+   "sub": "members are founding members.",
+   "checks": ["Enroll", "Get your FrickFake number", "Make your profile"],
+   "dur": 5.4
+  },
+  {
+   "type": "cta",
+   "logo": "frickfake",
+   "kicker": "Start the year real.",
+   "url": "frickfake-qizi.vercel.app",
+   "button": "ENROLL + GET YOUR NUMBER",
+   "foot": "Real people only. First 100 members = founding members",
+   "dur": 6.0
+  }
+ ]
+}

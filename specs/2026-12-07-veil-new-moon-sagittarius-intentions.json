@@ -1,0 +1,64 @@
+{
+ "theme": "veil",
+ "slug": "veil-new-moon-sagittarius-intentions",
+ "title": "New moon this week: set one intention",
+ "angle": "new moon prompts (new moon in Sagittarius)",
+ "scenes": [
+  {
+   "type": "hook",
+   "bg": "crystal-swirl.webp",
+   "kicker": "Sagittarius · this week",
+   "lines": [
+    "New moon.",
+    "*Clean slate."
+   ],
+   "sub": "What are you calling in?",
+   "dur": 4.2
+  },
+  {
+   "type": "bullets",
+   "bg": "ch-astrology.webp",
+   "title": "3 new moon prompts",
+   "numbered": true,
+   "items": [
+    [
+     "What am I ready to begin?",
+     "Name one thing. Just one."
+    ],
+    [
+     "What do I need to release?",
+     "Clear the ground first."
+    ],
+    [
+     "Where do I want to go?",
+     "Sagittarius loves a horizon."
+    ]
+   ],
+   "foot": "Write your answers down",
+   "dur": 7.2
+  },
+  {
+   "type": "statement",
+   "bg": "ch-tarot.webp",
+   "text": "Then pull a card for your intention.",
+   "sub": "Or cast the runes. Or read your tea leaves.",
+   "dur": 4.6
+  },
+  {
+   "type": "statement",
+   "bg": "vt-hub.webp",
+   "text": "One free reading in every room, every day.",
+   "sub": "Tarot · Runes · Astrology · Tea Leaf · Palm · Crystal Ball",
+   "dur": 4.8
+  },
+  {
+   "type": "cta",
+   "logo": "veil",
+   "kicker": "New moon, new start",
+   "headline": "Set your intention",
+   "url": "theveil.quest",
+   "button": "Get your free reading",
+   "dur": 6.0
+  }
+ ]
+}

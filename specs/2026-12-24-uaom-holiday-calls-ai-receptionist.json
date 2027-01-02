@@ -1,0 +1,87 @@
+{
+ "theme": "uaom",
+ "slug": "uaom-holiday-calls-ai-receptionist",
+ "title": "Closed for the holidays? Your calls aren't",
+ "angle": "holiday calls while the shop is closed (24/7 answering)",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "HVAC & PLUMBING OWNERS",
+   "lines": [
+    "You're closed.",
+    "*Calls aren't."
+   ],
+   "sub": "Who picks up over the holidays?",
+   "dur": 3.8
+  },
+  {
+   "type": "chat",
+   "title": "Sample call · Christmas Eve, 8 PM",
+   "messages": [
+    [
+     "them",
+     "Kitchen sink's backed up and we're hosting tomorrow. Can someone come?"
+    ],
+    [
+     "me",
+     "So sorry! I can book you in. What's your name?"
+    ],
+    [
+     "them",
+     "Dana. Thank you!"
+    ],
+    [
+     "me",
+     "You're booked for the first opening, Dana."
+    ]
+   ],
+   "dur": 8.0
+  },
+  {
+   "type": "bullets",
+   "title": "While you're off, it",
+   "items": [
+    [
+     "Answers every call & text",
+     "24/7, holidays too"
+    ],
+    [
+     "Answers questions your way",
+     "The way you would"
+    ],
+    [
+     "Books the job",
+     "Straight into your calendar"
+    ],
+    [
+     "Takes a message",
+     "When one's needed"
+    ]
+   ],
+   "dur": 6.5
+  },
+  {
+   "type": "big",
+   "kicker": "Get set up for",
+   "big": "$95",
+   "sub": "ONBOARDING",
+   "checks": [
+    "I set it all up for you",
+    "Test it before it goes live",
+    "You keep your number",
+    "Month to month. No contract."
+   ],
+   "dur": 5.5
+  },
+  {
+   "type": "cta",
+   "logo": "uaom",
+   "kicker": "TAKE THE DAY OFF",
+   "headline": "Be with family. Stay booked.",
+   "url": "ultimateaiofficemaster.com",
+   "button": "Book a free call",
+   "foot": "HVAC & plumbing · Riverside County",
+   "dur": 5.5
+  }
+ ]
+}

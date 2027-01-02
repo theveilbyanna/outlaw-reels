@@ -1,0 +1,76 @@
+{
+ "theme": "outlaw",
+ "slug": "outlaw-meta-ads-audience-research-checklist",
+ "title": "\"Everyone\" is not an audience: Meta ads audience checklist",
+ "angle": "audience research checklist",
+ "scenes": [
+  {
+   "type": "hook",
+   "kicker": "Your 2027 ad plan",
+   "lines": [
+    "\"EVERYONE\" IS",
+    "*NOT AN AUDIENCE."
+   ],
+   "sub": "Who is your ad for?",
+   "dur": 4.2
+  },
+  {
+   "type": "xlist",
+   "title": "NOT AN AUDIENCE:",
+   "items": [
+    "Everyone",
+    "Anyone local",
+    "Ages 18 to 65",
+    "Whoever sees it"
+   ],
+   "after": "A guess isn't a target.",
+   "dur": 5.0
+  },
+  {
+   "type": "bullets",
+   "title": "AUDIENCE CHECKLIST",
+   "numbered": true,
+   "items": [
+    [
+     "Who buys",
+     "Not who likes. Who pays."
+    ],
+    [
+     "What they want",
+     "The problem you solve"
+    ],
+    [
+     "Their words",
+     "How they ask for it"
+    ],
+    [
+     "Why they wait",
+     "What makes them say \"not yet\""
+    ]
+   ],
+   "dur": 6.2
+  },
+  {
+   "type": "big",
+   "kicker": "New year, new plan",
+   "big": "2027",
+   "sub": "KNOW YOUR BUYER.",
+   "checks": [
+    "Audience research first",
+    "Meta ads: Facebook + Instagram",
+    "Weekly reports, on time"
+   ],
+   "dur": 5.6
+  },
+  {
+   "type": "cta",
+   "logo": "outlaw",
+   "kicker": "Want the research done for you?",
+   "headline": "Email for details.",
+   "url": "outlawbuiltmedia@gmail.com",
+   "button": "OR DM ME",
+   "foot": "Meta Ads · White Label · Weekly Reports",
+   "dur": 6.5
+  }
+ ]
+}
